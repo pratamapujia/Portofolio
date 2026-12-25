@@ -20,7 +20,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative px-6 sm:px-10 lg:px-20 py-28 sm:py-36"
+      className="relative overflow-x-clip px-6 sm:px-10 lg:px-20 py-28 sm:py-36"
     >
       <div className="pointer-events-none absolute -bottom-20 left-1/2 -translate-x-1/2 h-[420px] w-[600px] rounded-full bg-gold/10 blur-[130px]" />
 

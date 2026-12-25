@@ -18,7 +18,14 @@ const EXPERIENCE = [
     company: "SMK Senopati Sedati",
     period: "2024 — Sekarang",
     desc: "Membantu tim IT dalam membangun aplikasi berbasis web untuk keperluan sekolah, mengatur jaringan internet, dan troubleshooting.",
-    tags: ["Network Engineer", "Web Developer", "Git", "Bootstrap", "Tailwind", "Laravel"],
+    tags: [
+      "Network Engineer",
+      "Web Developer",
+      "Git",
+      "Bootstrap",
+      "Tailwind",
+      "Laravel",
+    ],
   },
 ];
 
@@ -26,7 +33,7 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="relative px-6 sm:px-10 lg:px-20 py-28 sm:py-32"
+      className="relative overflow-x-clip px-6 sm:px-10 lg:px-20 py-28 sm:py-32"
     >
       <div className="pointer-events-none absolute top-0 left-0 h-[360px] w-[360px] rounded-full bg-gold/10 blur-[120px]" />
 

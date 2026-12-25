@@ -82,7 +82,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="relative px-6 sm:px-10 lg:px-20 py-28 sm:py-32"
+      className="relative overflow-x-clip px-6 sm:px-10 lg:px-20 py-28 sm:py-32"
     >
       <div className="pointer-events-none absolute top-1/3 right-0 h-[360px] w-[360px] rounded-full bg-teal/10 blur-[120px]" />
 
