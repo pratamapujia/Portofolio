@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import SmoothScroll from "@/components/SmoothScroll";
+// @ts-ignore: Next.js provides type support for global CSS imports.
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -37,7 +39,7 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
       <body className="font-body antialiased overflow-x-hidden">
-        {children}
+        <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>
   );

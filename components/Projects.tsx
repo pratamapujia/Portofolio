@@ -97,12 +97,18 @@ export default function Projects() {
           detailnya.
         </p>
 
-        <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {/* Container: flex-col di mobile agar sticky bekerja mulus, grid 2 kolom di desktop */}
+        <div className="mt-14 flex flex-col gap-6 sm:grid sm:grid-cols-2">
           {PROJECTS.map((project, index) => (
             <button
               key={project.name}
               onClick={() => setSelected(project)}
-              className="group relative text-left glass rounded-3xl overflow-hidden shadow-glass transition-all duration-300 hover:-translate-y-1.5 hover:bg-white/[0.06] hover:shadow-glass-lg"
+              style={{
+                // Memberi jarak tumpukan sedikit demi sedikit di mobile
+                top: `calc(5.5rem + ${index * 12}px)`,
+                zIndex: index + 1,
+              }}
+              className="group sticky sm:static w-full text-left glass rounded-3xl overflow-hidden shadow-glass transition-all duration-300 bg-ink/95 sm:bg-transparent backdrop-blur-xl sm:backdrop-blur-none sm:hover:-translate-y-1.5 sm:hover:bg-white/[0.06] sm:hover:shadow-glass-lg"
             >
               {/* thumbnail */}
               <div className="relative aspect-video overflow-hidden bg-gradient-to-br from-ink-soft to-ink">
